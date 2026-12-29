@@ -1,0 +1,19 @@
+{
+  "name": "bolt-n-nut-3d",
+  "version": "1.1.0",
+  "description": "BOLT N NUT — Tight aakkan nokki, life thanne loose aayi! A polished 3D engineering comedy browser game built with Three.js, PBR studio lighting, and procedural Web Audio.",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "dev": "python -m http.server 8080"
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "3d-game",
+    "pbr-materials",
+    "web-audio-api",
+    "malayalam-comedy",
+    "indie-game"
+  ],
+  "license": "MIT"
+}

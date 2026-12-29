@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+    <defs>
+        <linearGradient id="bgKtu" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fff1f2"/>
+            <stop offset="100%" stop-color="#ffe4e6"/>
+        </linearGradient>
+    </defs>
+    <rect width="400" height="240" fill="url(#bgKtu)" rx="8"/>
+
+    <!-- Exam Paper with big red F -->
+    <g transform="translate(140, 25)">
+        <rect x="0" y="0" width="120" height="150" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+        <line x1="20" y1="25" x2="100" y2="25" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+        <line x1="20" y1="45" x2="80" y2="45" stroke="#cbd5e1" stroke-width="2"/>
+        <line x1="20" y1="60" x2="90" y2="60" stroke="#cbd5e1" stroke-width="2"/>
+        <line x1="20" y1="75" x2="70" y2="75" stroke="#cbd5e1" stroke-width="2"/>
+        <line x1="20" y1="90" x2="85" y2="90" stroke="#cbd5e1" stroke-width="2"/>
+        
+        <!-- Big Red F / Supply Stamp -->
+        <circle cx="60" cy="115" r="26" fill="none" stroke="#e11d48" stroke-width="3"/>
+        <text x="60" y="125" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="900" fill="#e11d48">F</text>
+    </g>
+
+    <!-- Bottom Banner -->
+    <rect x="15" y="195" width="370" height="34" rx="6" fill="#ffffff" opacity="0.95"/>
+    <text x="200" y="217" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="12" fill="#be123c">
+        📝 പാസ്സാകും എന്ന് വിചാരിച്ചതാ... സപ്ലി!
+    </text>
+</svg>

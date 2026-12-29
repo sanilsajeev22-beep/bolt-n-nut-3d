@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+    <defs>
+        <linearGradient id="bgNutFall" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fee2e2"/>
+            <stop offset="100%" stop-color="#fecaca"/>
+        </linearGradient>
+        <radialGradient id="faceGrad" cx="50%" cy="45%" r="50%">
+            <stop offset="0%" stop-color="#fed7aa"/>
+            <stop offset="100%" stop-color="#ea580c"/>
+        </radialGradient>
+    </defs>
+    <rect width="400" height="240" fill="url(#bgNutFall)" rx="8"/>
+    
+    <!-- Shock background bursts -->
+    <path d="M 200 120 L 40 30 M 200 120 L 120 15 M 200 120 L 290 15 M 200 120 L 370 40 M 200 120 L 380 180 M 200 120 L 20 180" stroke="#f87171" stroke-width="2.5" stroke-dasharray="6,6" opacity="0.6"/>
+
+    <!-- Falling Nut tumbling into void -->
+    <g transform="translate(300, 140) rotate(42)">
+        <polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" fill="#64748b" stroke="#334155" stroke-width="4"/>
+        <circle cx="0" cy="0" r="12" fill="#0f172a"/>
+        <!-- Motion lines -->
+        <path d="M -15 -35 L -15 -55 M 0 -38 L 0 -60 M 15 -35 L 15 -55" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Shocked Caricature Character -->
+    <g transform="translate(130, 20)">
+        <!-- Hair -->
+        <path d="M 10 70 C -10 10 130 10 110 70 C 130 50 110 20 60 20 C 10 20 0 50 10 70 Z" fill="#0f172a"/>
+        <!-- Ears -->
+        <circle cx="10" cy="90" r="12" fill="#fb923c"/>
+        <circle cx="110" cy="90" r="12" fill="#fb923c"/>
+        <!-- Face -->
+        <ellipse cx="60" cy="92" rx="48" ry="52" fill="url(#faceGrad)"/>
+        <!-- Wide Shocked Eyes -->
+        <ellipse cx="40" cy="80" rx="14" ry="16" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+        <ellipse cx="80" cy="80" rx="14" ry="16" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+        <circle cx="40" cy="80" r="5" fill="#0f172a"/>
+        <circle cx="80" cy="80" r="5" fill="#0f172a"/>
+        <circle cx="42" cy="78" r="1.5" fill="#ffffff"/>
+        <circle cx="82" cy="78" r="1.5" fill="#ffffff"/>
+        <!-- Raised Arched Eyebrows -->
+        <path d="M 26 56 Q 40 44 54 54" stroke="#0f172a" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M 66 54 Q 80 44 94 56" stroke="#0f172a" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <!-- Wide Open O-Mouth in disbelief -->
+        <ellipse cx="60" cy="122" rx="16" ry="20" fill="#450a0a" stroke="#0f172a" stroke-width="3"/>
+        <ellipse cx="60" cy="130" rx="10" ry="7" fill="#dc2626"/>
+        <!-- Sweat drops -->
+        <path d="M 106 70 C 106 60 116 55 116 68 C 116 75 106 75 106 70 Z" fill="#38bdf8"/>
+    </g>
+
+    <!-- Malayalam text banner in meme card -->
+    <rect x="20" y="195" width="360" height="34" rx="6" fill="#ffffff" opacity="0.95"/>
+    <text x="200" y="218" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" fill="#dc2626">
+        🔩 ടൈറ്റ് ആക്കാൻ നോക്കി... ലൂസ് ആയി!
+    </text>
+</svg>
