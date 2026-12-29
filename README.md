@@ -3,11 +3,14 @@
 > **"Tight aakkan nokki, life thanne loose aayi!"**  
 > A light-themed 3D engineering comedy browser game built with **Three.js (r128)**, procedural **PBR materials & studio IBL**, native **ES6 modules**, and 100% procedural **Web Audio API** synthesis.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Play%20Now-059669?style=flat-square&logo=github)](https://sanilsajeev22-beep.github.io/bolt-n-nut-3d/)
 [![Three.js](https://img.shields.io/badge/Three.js-r128-0f172a?style=flat-square&logo=three.js)](https://threejs.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6%20Modules-d97706?style=flat-square&logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Web Audio API](https://img.shields.io/badge/Audio-Procedural%20Web%20Audio-2563eb?style=flat-square)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
 [![Dependencies](https://img.shields.io/badge/Runtime%20Dependencies-0-059669?style=flat-square)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569?style=flat-square)](LICENSE)
+
+**[▶ Play Live Demo](https://sanilsajeev22-beep.github.io/bolt-n-nut-3d/)** · **[Source Code](https://github.com/sanilsajeev22-beep/bolt-n-nut-3d)**
 
 ![BOLT N NUT — Live 3D WebGL Gameplay](docs/screenshot-main.png)
 
@@ -115,20 +118,21 @@ Open `http://localhost:8080/index.html`.
 
 ---
 
-## Deploy to GitHub Pages
+## Live Deployment (GitHub Pages)
 
-Because this project uses pure static HTML, CSS, ES6 modules, and a vendored `three.min.js` with zero build tooling:
+This project is deployed directly from the `main` branch (`/root`) with zero build tooling:
 
-1. Push the repository to GitHub (e.g., `bolt-n-nut-3d`).
-2. Open **Settings → Pages → Build and deployment**.
-3. Set **Source** to `Deploy from a branch`, select `main` and `/ (root)`, then click **Save**.
-4. Your live portfolio demo URL will be ready within a minute.
+- **Live Demo:** https://sanilsajeev22-beep.github.io/bolt-n-nut-3d/
+- **Repository:** https://github.com/sanilsajeev22-beep/bolt-n-nut-3d
+
+To fork and deploy your own copy, go to **Settings → Pages → Build and deployment**, set **Source** to `Deploy from a branch`, select `main` and `/ (root)`, and click **Save**.
 
 ---
 
 ## Verification Status
 
-Verified statically and in headless Google Chrome (SwiftShader WebGL):
+Verified statically, in headless Google Chrome (SwiftShader WebGL), and on live GitHub Pages:
+- **Live deployment verified (`HTTP 200 OK`)** at `https://sanilsajeev22-beep.github.io/bolt-n-nut-3d/`
 - **16/16 HTTP 200** asset checks (`index.html`, `style.css`, `three.min.js`, all 9 `src/*.js` modules, all 5 `assets/memes/*.svg` illustrations)
 - **Zero JS runtime errors, module errors, Three.js warnings, or 404s** in headless Chrome console
 - Live WebGL screenshot captured above (`docs/screenshot-main.png`) confirming studio IBL reflections, chamfered bolt & nut, continuous helical thread, `17mm CR-V` spanner, `SLIP OIL` oiler, and single-row HUD dock

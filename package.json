@@ -2,6 +2,14 @@
   "name": "bolt-n-nut-3d",
   "version": "1.1.0",
   "description": "BOLT N NUT — Tight aakkan nokki, life thanne loose aayi! A polished 3D engineering comedy browser game built with Three.js, PBR studio lighting, and procedural Web Audio.",
+  "homepage": "https://sanilsajeev22-beep.github.io/bolt-n-nut-3d/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sanilsajeev22-beep/bolt-n-nut-3d.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sanilsajeev22-beep/bolt-n-nut-3d/issues"
+  },
   "scripts": {
     "start": "python -m http.server 8080",
     "dev": "python -m http.server 8080"
@@ -13,7 +21,8 @@
     "pbr-materials",
     "web-audio-api",
     "malayalam-comedy",
-    "indie-game"
+    "indie-game",
+    "portfolio"
   ],
   "license": "MIT"
 }
